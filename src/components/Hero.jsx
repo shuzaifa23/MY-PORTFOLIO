@@ -87,10 +87,20 @@ const Hero = ({ onVideoLoaded }) => {
       <div className="absolute inset-0 bg-gradient-to-tr from-black/70 via-transparent to-transparent z-10" />
 
       {/* Content Container */}
-      <div className="absolute inset-0 z-20 px-6 pb-20 md:pb-[8%] md:px-12 max-w-7xl mx-auto flex flex-col md:flex-row justify-end md:justify-between items-start md:items-end text-left w-full">
+      <div className="absolute inset-0 z-20 px-5 pb-24 sm:px-6 sm:pb-28 md:pb-[8%] md:px-12 max-w-7xl mx-auto flex flex-col md:flex-row justify-end md:justify-between items-start md:items-end text-left w-full">
         
         {/* Left Side: Text and Buttons */}
         <div className="flex flex-col items-start text-left max-w-2xl w-full">
+          {/* Highlight Badge */}
+          {heroContent.badge && (
+            <div
+              data-aos="fade-up"
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#8E6FCE]/25 border border-[#8E6FCE]/60 backdrop-blur-md text-[11px] sm:text-xs font-mono font-bold tracking-wider uppercase text-purple-200 mb-4 shadow-[0_0_20px_rgba(142,111,206,0.3)]"
+            >
+              <span className="w-2 h-2 rounded-full bg-[#D4E137] animate-pulse shrink-0" />
+              <span>{heroContent.badge}</span>
+            </div>
+          )}
 
           {/* Main Heading */}
           <h1 

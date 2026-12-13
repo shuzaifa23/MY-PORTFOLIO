@@ -66,6 +66,28 @@ const FlaskIcon = () => (
   </div>
 );
 
+const NodeIcon = () => (
+  <div className="flex flex-col items-center gap-2">
+    <svg className="w-16 h-16 md:w-20 md:h-20" viewBox="0 0 128 128" fill="none">
+      <rect width="128" height="128" rx="24" fill="#1E293B" />
+      <path d="M64 20 L102 42 V86 L64 108 L26 86 V42 Z" fill="#68A063" fillOpacity="0.18" stroke="#68A063" strokeWidth="5" strokeLinejoin="round" />
+      <text x="64" y="70" fill="#FFFFFF" fontSize="16" fontFamily="sans-serif" fontWeight="900" textAnchor="middle">Node.js</text>
+    </svg>
+    <span className="text-xs font-bold text-white/70 uppercase tracking-wider">Node.js</span>
+  </div>
+);
+
+const FastApiIcon = () => (
+  <div className="flex flex-col items-center gap-2">
+    <svg className="w-16 h-16 md:w-20 md:h-20" viewBox="0 0 128 128" fill="none">
+      <rect width="128" height="128" rx="24" fill="#1E293B" />
+      <circle cx="64" cy="64" r="38" fill="#05998B" fillOpacity="0.2" stroke="#05998B" strokeWidth="5" />
+      <path d="M68 38 L48 68 H63 L59 90 L80 60 H65 Z" fill="#05998B" />
+    </svg>
+    <span className="text-xs font-bold text-white/70 uppercase tracking-wider">FastAPI</span>
+  </div>
+);
+
 const About = () => {
   return (
     <section id="about" className="bg-[#8E6FCE] pt-20 pb-40 px-6 md:px-12 w-full relative overflow-hidden font-sans">
@@ -106,14 +128,20 @@ const About = () => {
           />
 
           {/* Horizontal Skills Row */}
-          <div className="flex items-center gap-10 mt-8">
-            <div data-aos="zoom-in" data-aos-delay="300" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+          <div className="flex flex-wrap items-center justify-start gap-6 sm:gap-8 md:gap-10 mt-8">
+            <div data-aos="zoom-in" data-aos-delay="250" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
               <PythonIcon />
             </div>
+            <div data-aos="zoom-in" data-aos-delay="350" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <NodeIcon />
+            </div>
             <div data-aos="zoom-in" data-aos-delay="450" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <FastApiIcon />
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="550" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
               <JavaIcon />
             </div>
-            <div data-aos="zoom-in" data-aos-delay="600" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+            <div data-aos="zoom-in" data-aos-delay="650" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
               <FlaskIcon />
             </div>
           </div>

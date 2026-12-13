@@ -1,9 +1,10 @@
-import React from 'react';
 import { technicalSkills } from '../data/portfolioData';
+import SkillIcon from './SkillIcon';
 
 const SkillBadge = ({ name }) => (
-  <div className="px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white text-sm font-semibold tracking-wide hover:bg-[#8E6FCE]/20 hover:border-[#8E6FCE]/50 hover:text-purple-300 hover:scale-[1.05] hover:shadow-[0_0_15px_rgba(142,111,206,0.3)] transition-all duration-300 cursor-default select-none">
-    {name}
+  <div className="flex items-center gap-2.5 px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white text-sm font-semibold tracking-wide hover:bg-[#8E6FCE]/20 hover:border-[#8E6FCE]/50 hover:text-purple-300 hover:scale-[1.05] hover:shadow-[0_0_15px_rgba(142,111,206,0.3)] transition-all duration-300 cursor-default select-none">
+    <SkillIcon name={name} />
+    <span>{name}</span>
   </div>
 );
 
