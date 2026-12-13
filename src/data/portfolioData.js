@@ -35,11 +35,11 @@ export const socialLinks = {
 };
 
 export const heroContent = {
-  badge: "1 Year Internship Experience · MCA Graduate · Bengaluru",
   greeting: "Hi, I'm Mohamed Huzaifa S",
   titleHighlight: "Software Engineer · Full-Stack, Backend & AI",
   subtitle:
     "MCA graduate & Software Engineer with 1 year of hands-on internship experience building scalable backend services, full-stack web apps, AI-powered systems, and hardware-software integrations.",
+  subtitleHighlight: "1 year of hands-on internship experience",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
