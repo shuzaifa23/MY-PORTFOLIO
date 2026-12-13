@@ -113,7 +113,7 @@ const Hero = ({ onVideoLoaded }) => {
               return (
                 <>
                   {before}
-                  <span className="inline-block bg-[#8E6FCE]/40 text-[#D4E137] font-extrabold px-2 py-0.5 rounded-md border border-[#8E6FCE]/70 shadow-[0_0_15px_rgba(142,111,206,0.35)]">
+                  <span className="inline-block bg-black/25 backdrop-blur-sm text-white font-bold px-2 py-0.5 rounded-md border border-white/30">
                     {target}
                   </span>
                   {after}
